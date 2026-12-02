@@ -7,7 +7,7 @@ import WaterHero from "@/components/WaterHero";
 import { siteConfig, whatsappUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Custom-Labelled 500 ml Water Bottles | ZarVera",
+  title: "Custom-Labelled 500 ml Water Bottles",
   description: "Explore ZarVera's custom-labelled 500 ml drinking-water bottles, from label planning to complete filled, capped and sealed supply. Minimum order: 500 bottles.",
   alternates: { canonical: "/bottles" },
 };

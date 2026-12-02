@@ -32,7 +32,7 @@ export default function WaterBottleVisual({
   const secondaryInk = custom && labelColour ? ink : "#087e8b";
 
   return (
-    <div className={compact ? "water-product-stage apnaab-product-stage is-compact" : "water-product-stage apnaab-product-stage"} role="img" aria-label="ZarVera realistic clear 500 millilitre PET drinking-water bottle illustration">
+    <div className={compact ? "water-product-stage apnaab-product-stage is-compact" : "water-product-stage apnaab-product-stage"} role="img" aria-label={custom ? "500 ml bottle label preview: " + label : "ZarVera 500 ml drinking-water bottle illustration"}>
       <span className="apnaab-stage-halo" aria-hidden="true" />
       <svg className="apnaab-bottle-svg" viewBox="0 0 380 710" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
         <defs>
@@ -113,8 +113,8 @@ export default function WaterBottleVisual({
         <rect x="98" y="319" width="184" height="139" rx="10" fill={custom && labelColour ? labelColour : `url(#${labelFill})`} stroke="#ffffff" strokeWidth="4"/>
         <rect x="105" y="326" width="170" height="125" rx="7" fill="none" stroke="#0b7d91" strokeOpacity=".22" strokeWidth="1.5"/>
         <path d="M113 344H267" stroke="#12a5ab" strokeOpacity=".26" strokeWidth="2"/>
-        {custom ? (logoSrc ? <image href={logoSrc} x="125" y="345" width="130" height="38" preserveAspectRatio="xMidYMid meet"/> : <path d="M190 345C181 357 177 363 177 370A13 13 0 0 0 203 370C203 363 199 357 190 345Z" fill={ink} opacity=".9"/>) : <image href="/apnaab-symbol.svg" x="170" y="344" width="40" height="31" preserveAspectRatio="xMidYMid meet"/>}
-        <text x="190" y="405" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize={custom ? Math.min(27, 240 / Math.max(label.length, 1)) : 29} fontWeight="800" letterSpacing={custom ? "0" : "1.2"} fill={ink}>{label}</text>
+        {custom ? (logoSrc ? <image href={logoSrc} x="125" y="345" width="130" height="38" preserveAspectRatio="xMidYMid meet"/> : <path d="M190 345C181 357 177 363 177 370A13 13 0 0 0 203 370C203 363 199 357 190 345Z" fill={ink} opacity=".9"/>) : <image href="/zarvera-symbol.svg" x="169" y="337" width="42" height="47" preserveAspectRatio="xMidYMid meet"/>}
+        <text x="190" y="405" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize={custom ? Math.min(27, 175 / Math.max(label.length, 1)) : 29} fontWeight="800" letterSpacing={custom ? "0" : "1.2"} fill={ink}>{label}</text>
         <text x="190" y="426" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="9" fontWeight="800" letterSpacing="2.2" fill={secondaryInk}>CUSTOM DRINKING WATER</text>
         <path d="M135 438H245" stroke="#0e9fa7" strokeOpacity=".45" strokeWidth="1.5"/>
         <text x="190" y="448" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="7" fontWeight="700" letterSpacing="1.4" fill={custom ? ink : "#527987"}>YOUR IDENTITY · YOUR LABEL</text>

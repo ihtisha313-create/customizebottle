@@ -6,7 +6,7 @@ import WaterHero from "@/components/WaterHero";
 import { siteConfig, whatsappUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About ZarVera | Custom Bottle Branding in Pakistan",
+  title: "About Us | Custom Bottle Branding in Pakistan",
   description: "Meet ZarVera, a Peshawar-based service helping businesses plan custom-labelled 500 ml drinking-water bottles.",
   alternates: { canonical: "/about" },
 };

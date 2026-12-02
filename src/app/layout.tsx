@@ -16,6 +16,7 @@ import "./responsive.css";
 import "./design-system.css";
 import "./home-editorial.css";
 import "./inner-editorial.css";
+import "./launch-polish.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
@@ -53,7 +54,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@context": "https://schema.org",
     "@type": "Organization",
     name: siteConfig.name,
-    logo: siteConfig.domain + "/apnaab-logo.svg",
+    logo: siteConfig.domain + "/zarvera-logo.svg",
     slogan: siteConfig.tagline,
     url: siteConfig.domain,
     description: "Customized drinking-water bottles for businesses.",
@@ -70,7 +71,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }} />
           <a className="skip-to-content" href="#main-content">Skip to content</a>
           <Header />
-          <main id="main-content">{children}</main>
+          <main id="main-content" tabIndex={-1}>{children}</main>
           <Footer />
           <WhatsAppFloat />
         </LocaleProvider>

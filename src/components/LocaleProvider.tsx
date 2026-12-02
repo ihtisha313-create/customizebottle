@@ -34,7 +34,8 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
   const value = useMemo(() => ({ locale, setLocale }), [locale]);
 
   useEffect(() => {
-    const stored = window.localStorage.getItem("apnaab-language");
+    let stored: string | null = null;
+    try { stored = window.localStorage.getItem("zarvera-language") ?? window.localStorage.getItem("apnaab-language"); } catch { /* storage unavailable */ }
     if (stored === "ur") setLocale("ur");
   }, []);
 
@@ -42,7 +43,7 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
     const root = document.documentElement;
     root.lang = locale;
     root.dir = locale === "ur" ? "rtl" : "ltr";
-    window.localStorage.setItem("apnaab-language", locale);
+    try { window.localStorage.setItem("zarvera-language", locale); } catch { /* storage unavailable */ }
 
     let cancelled = false;
     let observer: MutationObserver | undefined;
@@ -172,7 +173,7 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
         if (!cancelled) {
           root.lang = "en";
           root.dir = "ltr";
-          window.localStorage.setItem("apnaab-language", "en");
+          try { window.localStorage.setItem("zarvera-language", "en"); } catch { /* storage unavailable */ }
           setLocale("en");
         }
       }

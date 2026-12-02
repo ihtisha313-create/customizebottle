@@ -21,7 +21,7 @@ export default function QuoteForm() {
       return;
     }
     const amount = Number(quantity);
-    if (!Number.isSafeInteger(amount) || amount < siteConfig.minimumOrder) {
+    if (!Number.isSafeInteger(amount) || amount < siteConfig.minimumOrder || amount > 1000000) {
       setError("The minimum order is " + siteConfig.minimumOrder + " bottles. Please enter " + siteConfig.minimumOrder + " or more.");
       return;
     }
@@ -46,7 +46,7 @@ export default function QuoteForm() {
       <div className="form-grid">
         <label className="form-field"><span>Your name *</span><input value={name} onChange={(e) => setName(e.target.value)} placeholder="Your full name" autoComplete="name" maxLength={100} required /></label>
         <label className="form-field"><span>Business or organisation *</span><input value={business} onChange={(e) => setBusiness(e.target.value)} placeholder="e.g. hotel, restaurant or company" autoComplete="organization" maxLength={120} required /></label>
-        <label className="form-field"><span>Business type</span><select value={businessType} onChange={(e) => setBusinessType(e.target.value)}><option>Hotel</option><option>Restaurant / Cafe</option><option>Hospital / Clinic</option><option>Wedding Hall</option><option>Corporate / Event</option><option>Catering</option><option>Other</option></select></label>
+        <label className="form-field"><span>Business type</span><select value={businessType} onChange={(e) => setBusinessType(e.target.value)}>{["Hotel", "Restaurant / Cafe", "Hospital / Clinic", "Wedding Hall", "Corporate / Event", "Catering", "Other"].map(type => <option key={type} value={type}>{type}</option>)}</select></label>
         <label className="form-field"><span>Preferred contact number</span><input type="tel" value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="Phone or WhatsApp number" autoComplete="tel" maxLength={30} /></label>
         <label className="form-field"><span>How many bottles do you need? *</span><input type="number" min={siteConfig.minimumOrder} max="1000000" step="1" value={quantity} onChange={(e) => setQuantity(e.target.value)} required /><small>Minimum order: {siteConfig.minimumOrder} bottles</small></label>
         <label className="form-field"><span>City for delivery *</span><input value={city} onChange={(e) => setCity(e.target.value)} placeholder="e.g. Peshawar" autoComplete="address-level2" maxLength={100} required /></label>

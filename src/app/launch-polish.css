@@ -1,0 +1,28 @@
+/* Phase 4: launch checks, mobile ergonomics, and shared vector asset. */
+.site-header .brand-mark img { display:block; width:100%; height:100%; object-fit:contain; }
+.footer-vector-brand > img { display:block; width:56px; height:58px; object-fit:contain; flex-shrink:0; }
+.skip-to-content { position:fixed !important; display:block !important; top:8px !important; inset-inline-start:8px; z-index:1000; padding:12px 18px; border-radius:8px; background:#082442; color:#fff; transform:translateY(-180%); opacity:0; pointer-events:none; }
+.skip-to-content:focus { transform:none; opacity:1; pointer-events:auto; }
+#main-content:focus { outline:none; }
+:where(a,button,input,select,textarea,summary):focus-visible { outline:3px solid #0284c7; outline-offset:3px; }
+.zv-home .home-industry-card:focus-visible,.zv-inner .portfolio-filter:focus-visible { outline:3px solid #0284c7; outline-offset:4px; }
+.zv-studio-controls .form-error,.quote-form .form-error { color:#9f1239; background:#fff1f2; border:1px solid #fecdd3; padding:12px; border-radius:10px; font-size:14px; }
+.zv-inner .zv-studio-section { scroll-margin-top:12px; }
+.zv-home .home-hero-media.is-static .home-hero-video,.zv-home .home-hero-media.video-disabled .home-hero-video { display:none !important; }
+.zv-home .home-hero.is-motion-paused :is(.hero-bubble,.apnaab-bottle-svg,.apnaab-stage-halo,.apnaab-water-surface,.apnaab-bubble,.apnaab-bottle-sheen,.apnaab-label-shimmer,.apnaab-cap-glint) { animation-play-state:paused !important; }
+@media (max-width:1023px) {
+ .zv-home .home-hero-video { display:none !important; }
+ .water-world { display:none !important; }
+}
+@media (max-width:560px) {
+ .footer-vector-brand > img { width:48px; height:50px; }
+ .zv-home .home-fact { min-width:0; }
+ .zv-home .home-fact strong,.zv-home .home-fact small { overflow-wrap:anywhere; }
+ .zv-inner .contact-form-card,.zv-studio-controls { min-width:0; }
+ .zv-studio-controls input[type="file"] { font-size:14px; }
+ .zv-inner .closing-cta .button,.zv-home .home-cta-actions .button { min-width:0; white-space:normal; text-align:center; }
+ .zv-inner .portfolio-filters { gap:8px; }
+ .zv-inner .portfolio-filter { min-height:44px; padding-inline:12px; }
+ .whatsapp-float { bottom:calc(12px + env(safe-area-inset-bottom,0px)); inset-inline-end:12px; }
+}
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto !important; } *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; } }

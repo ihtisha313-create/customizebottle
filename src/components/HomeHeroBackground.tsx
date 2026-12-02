@@ -33,7 +33,8 @@ export default function HomeHeroBackground() {
       connection?.effectiveType === "2g" ||
       connection?.effectiveType === "slow-2g"
     ) {
-      mediaRoot?.classList.add("is-static");
+      mediaRoot?.classList.add("is-static", "video-disabled");
+      video.closest(".home-hero")?.classList.add("is-motion-paused");
       return;
     }
 
@@ -66,6 +67,7 @@ export default function HomeHeroBackground() {
       if (!videoAllowed || isScrolling || !isInView || document.visibilityState !== "visible" || hasRequestedVideo) return;
 
       hasRequestedVideo = true;
+      video.src = VIDEO;
       video.load();
       void video.play().catch(() => {
         // The still poster and CSS water effects remain visible if autoplay is blocked.
@@ -161,7 +163,7 @@ export default function HomeHeroBackground() {
         tabIndex={-1}
         disablePictureInPicture
       >
-        <source src={VIDEO} type="video/mp4" />
+        {/* Video source is assigned only after the desktop visibility and connection checks. */}
       </video>
 
       <div className="home-hero-visual-effects">
