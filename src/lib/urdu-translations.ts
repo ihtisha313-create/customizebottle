@@ -649,6 +649,22 @@ const urduTranslations: Record<string, string> = {
   "Chat directly on WhatsApp": "واٹس ایپ پر براہِ راست بات کریں",
   "When you choose Urdu, the site saves that language preference in your browser's local storage so it can remember your choice on a later visit. That preference is not sent to ZarVera.": "جب آپ اردو منتخب کرتے ہیں تو ویب سائٹ آپ کی زبان کی یہ ترجیح براؤزر کی لوکل اسٹوریج میں محفوظ کرتی ہے تاکہ اگلی بار آپ کی پسند یاد رکھی جا سکے۔ یہ ترجیح ZarVera کو نہیں بھیجی جاتی۔",
   "Page Not Found": "صفحہ نہیں ملا",
+  "QUESTIONS, ANSWERED": "آپ کے سوالات کے جواب",
+  "Good to know before ordering.": "آرڈر سے پہلے اہم معلومات",
+  "Everything you need to get started with your branded bottled water.": "اپنے برانڈ کی پانی کی بوتلوں کا آرڈر شروع کرنے کے لیے ضروری معلومات۔",
+  "Ask us a question": "ہم سے سوال کریں",
+  "YOUR LABEL, YOUR IDENTITY": "آپ کا لیبل، آپ کی پہچان",
+  "See what your brand could look like.": "دیکھیں آپ کا برانڈ کیسا دکھ سکتا ہے۔",
+  "Explore presentation ideas for hospitality, events and businesses. These are illustrative examples, not completed customer orders.": "مہمان نوازی، تقریبات اور کاروبار کے لیے ڈیزائن کے آئیڈیاز دیکھیں۔ یہ صرف مثالیں ہیں، مکمل شدہ کسٹمر آرڈرز نہیں۔",
+  "Explore the portfolio": "پورٹ فولیو دیکھیں",
+  "Our minimum order is 500 bottles. Share your quantity and delivery city so we can prepare a quotation.": "کم از کم آرڈر 500 بوتلوں کا ہے۔ قیمت معلوم کرنے کے لیے تعداد اور شہر بتائیں۔",
+  "Can I use my own business logo?": "کیا میں اپنا کاروباری لوگو استعمال کر سکتا ہوں؟",
+  "Yes. Send your logo, preferred colours and business details. We discuss the label design with you before you approve the order.": "جی ہاں۔ اپنا لوگو، پسندیدہ رنگ اور کاروباری تفصیلات بھیجیں۔ آرڈر کی منظوری سے پہلے لیبل ڈیزائن پر بات کریں گے۔",
+  "Are the bottles filled and sealed?": "کیا بوتلیں بھری اور سیل شدہ ہیں؟",
+  "Yes. The agreed order includes 500 ml drinking-water bottles, filling, caps, seals and custom labels.": "جی ہاں۔ طے شدہ آرڈر میں 500 ملی لیٹر پانی کی بوتلیں، بھرائی، ڈھکن، سیل اور خصوصی لیبل شامل ہیں۔",
+  "How much does a customized bottle order cost?": "خصوصی لیبل والی بوتلوں کے آرڈر کی قیمت کیا ہے؟",
+  "Pricing depends on the quantity, label requirements and delivery arrangements. Request a quotation for your specific order.": "قیمت تعداد، لیبل اور ڈیلیوری کے انتظامات پر منحصر ہے۔ اپنے آرڈر کی قیمت معلوم کریں۔",
+  "We coordinate from Peshawar. Ask about delivery to your city, and we will confirm the available arrangements in your quotation.": "ہم پشاور سے کام کرتے ہیں۔ اپنے شہر کی ڈیلیوری کے بارے میں پوچھیں، دستیاب انتظامات قیمت کے ساتھ بتائیں گے۔",
 };
 
 export default urduTranslations;

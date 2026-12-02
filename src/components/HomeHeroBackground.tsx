@@ -37,13 +37,9 @@ export default function HomeHeroBackground() {
       return;
     }
 
-    // The CSS water and bubbles are the mobile visual. Do not download a large
-    // full-HD background film on phones, tablets or weaker 3G connections.
-    if (window.matchMedia("(max-width: 1023px)").matches || connection?.effectiveType === "3g") {
-      mediaRoot?.classList.add("video-disabled");
-      return;
-    }
-
+    // Mobile retains the CSS water visuals, including scroll pause, without loading video.
+    const videoAllowed = !window.matchMedia("(max-width: 1023px)").matches && connection?.effectiveType !== "3g";
+    if (!videoAllowed) mediaRoot?.classList.add("video-disabled");
     const idleWindow = window as IdleWindow;
     const heroRoot = video.closest(".home-hero");
     let isInView = false;
@@ -67,7 +63,7 @@ export default function HomeHeroBackground() {
     const startVideo = () => {
       idleHandle = undefined;
       timeoutHandle = undefined;
-      if (!isInView || document.visibilityState !== "visible" || hasRequestedVideo) return;
+      if (!videoAllowed || isScrolling || !isInView || document.visibilityState !== "visible" || hasRequestedVideo) return;
 
       hasRequestedVideo = true;
       video.load();
@@ -77,7 +73,7 @@ export default function HomeHeroBackground() {
     };
 
     const playWhenVisible = () => {
-      if (!isInView || isScrolling || document.visibilityState !== "visible") return;
+      if (!videoAllowed || !isInView || isScrolling || document.visibilityState !== "visible") return;
 
       if (hasRequestedVideo) {
         void video.play().catch(() => {});
@@ -97,6 +93,7 @@ export default function HomeHeroBackground() {
     const observer = new IntersectionObserver(
       ([entry]) => {
         isInView = Boolean(entry?.isIntersecting);
+        heroRoot?.classList.toggle("is-motion-paused", !isInView || document.hidden);
         if (isInView) playWhenVisible();
         else {
           cancelScheduledLoad();
@@ -106,9 +103,10 @@ export default function HomeHeroBackground() {
       { threshold: 0.05 }
     );
 
-    observer.observe(video);
+    if (heroRoot) observer.observe(heroRoot);
 
     const handleVisibilityChange = () => {
+      heroRoot?.classList.toggle("is-motion-paused", !isInView || document.hidden);
       if (document.visibilityState === "visible") playWhenVisible();
       else {
         cancelScheduledLoad();
@@ -119,10 +117,11 @@ export default function HomeHeroBackground() {
     const handleScroll = () => {
       if (!isInView) return;
 
+      if (!isScrolling) video.pause();
       isScrolling = true;
       heroRoot?.classList.add("is-scrolling");
       mediaRoot?.classList.add("is-scrolling");
-      video.pause();
+      cancelScheduledLoad();
 
       if (scrollTimer !== undefined) window.clearTimeout(scrollTimer);
       scrollTimer = window.setTimeout(() => {
@@ -143,7 +142,7 @@ export default function HomeHeroBackground() {
       observer.disconnect();
       document.removeEventListener("visibilitychange", handleVisibilityChange);
       window.removeEventListener("scroll", handleScroll);
-      heroRoot?.classList.remove("is-scrolling");
+      heroRoot?.classList.remove("is-scrolling", "is-motion-paused");
       mediaRoot?.classList.remove("is-scrolling");
       video.pause();
     };

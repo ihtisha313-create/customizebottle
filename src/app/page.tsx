@@ -31,38 +31,8 @@ const benefits = [
 
 export default function HomePage() {
   return (
-    <>
+    <div className="zv-home">
       <HomeHeroSlideshow />
-
-      <section className="home-intent-section" aria-labelledby="home-intent-title">
-        <div className="container">
-          <div className="home-intent-heading">
-            <span className="home-section-kicker">BRANDED WATER, MADE SIMPLE</span>
-            <h2 id="home-intent-title">Where would you like to use your branded water?</h2>
-            <p>From everyday hospitality to a one-day celebration, we’ll help you plan a bottle order that suits the occasion.</p>
-          </div>
-          <div className="home-intent-grid">
-            <Link className="home-intent-card" href="/industries">
-              <span className="home-intent-card-icon"><Icon name="building" size={21}/></span>
-              <h3>For my business</h3>
-              <p>For hotels, restaurants, clinics, offices and other customer-facing spaces.</p>
-              <span>Explore business uses <Icon name="arrow" size={14}/></span>
-            </Link>
-            <Link className="home-intent-card" href="/industries">
-              <span className="home-intent-card-icon"><Icon name="calendar" size={21}/></span>
-              <h3>For an event</h3>
-              <p>For weddings, celebrations, conferences and hosted events.</p>
-              <span>Explore event ideas <Icon name="arrow" size={14}/></span>
-            </Link>
-            <Link className="home-intent-card" href="/contact">
-              <span className="home-intent-card-icon"><Icon name="message" size={21}/></span>
-              <h3>I need a quotation</h3>
-              <p>Tell us how many bottles you need, where they are going and what you have in mind for the label.</p>
-              <span>Request a quotation <Icon name="arrow" size={14}/></span>
-            </Link>
-          </div>
-        </div>
-      </section>
 
       <section className="home-quick-facts water-glass-strip">
         <div className="container home-quick-facts-grid">
@@ -85,10 +55,10 @@ export default function HomePage() {
             <small>Prepared to the agreed specifications</small>
           </div>
           <div className="home-fact home-fact-location" data-reveal>
-            <span className="home-fact-icon"><Icon name="pin" size={20} /></span>
-            <span className="home-fact-label">BASED IN</span>
-            <strong>Peshawar</strong>
-            <small>Ask about delivery to your city</small>
+            <span className="home-fact-icon"><Icon name="package" size={20} /></span>
+            <span className="home-fact-label">MINIMUM ORDER</span>
+            <strong>{siteConfig.minimumOrder} bottles</strong>
+            <small>Minimum order</small>
           </div>
         </div>
       </section>
@@ -111,7 +81,7 @@ export default function HomePage() {
           </div>
           <div className="home-product-water" data-reveal>
             <WaterBottleVisual label="ZarVera" caption="THE ZARVERA SIGNATURE" />
-            <div className="home-product-water-note"><span>01 / 03</span><strong>Water, shaped around your identity.</strong><small>Illustrative design direction</small></div>
+            <div className="home-product-water-note"><strong>Water, shaped around your identity.</strong><small>Illustrative design direction</small></div>
           </div>
         </div>
       </section>
@@ -193,6 +163,44 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="zv-portfolio-teaser" aria-labelledby="zv-portfolio-title"><div className="container zv-portfolio-panel"><div><span className="home-section-kicker">YOUR LABEL, YOUR IDENTITY</span><h2 id="zv-portfolio-title">See what your brand could look like.</h2><p>Explore presentation ideas for hospitality, events and businesses. These are illustrative examples, not completed customer orders.</p><Link className="button button-primary" href="/portfolio">Explore the portfolio <Icon name="arrow" size={16}/></Link></div><div className="zv-portfolio-preview"><WaterBottleVisual label="YOUR BRAND" caption="" compact /></div></div></section>
+
+      <section className="home-intent-section" aria-labelledby="home-intent-title">
+        <div className="container">
+          <div className="home-intent-heading">
+            <span className="home-section-kicker">BRANDED WATER, MADE SIMPLE</span>
+            <h2 id="home-intent-title">Where would you like to use your branded water?</h2>
+            <p>From everyday hospitality to a one-day celebration, we’ll help you plan a bottle order that suits the occasion.</p>
+          </div>
+          <div className="home-intent-grid">
+            <Link className="home-intent-card" href="/industries">
+              <span className="home-intent-card-icon"><Icon name="building" size={21}/></span>
+              <h3>For my business</h3>
+              <p>For hotels, restaurants, clinics, offices and other customer-facing spaces.</p>
+              <span>Explore business uses <Icon name="arrow" size={14}/></span>
+            </Link>
+            <Link className="home-intent-card" href="/industries">
+              <span className="home-intent-card-icon"><Icon name="calendar" size={21}/></span>
+              <h3>For an event</h3>
+              <p>For weddings, celebrations, conferences and hosted events.</p>
+              <span>Explore event ideas <Icon name="arrow" size={14}/></span>
+            </Link>
+            <Link className="home-intent-card" href="/contact">
+              <span className="home-intent-card-icon"><Icon name="message" size={21}/></span>
+              <h3>I need a quotation</h3>
+              <p>Tell us how many bottles you need, where they are going and what you have in mind for the label.</p>
+              <span>Request a quotation <Icon name="arrow" size={14}/></span>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="zv-faq" aria-labelledby="zv-faq-title"><div className="container zv-faq-grid"><div className="zv-faq-intro"><span className="home-section-kicker">QUESTIONS, ANSWERED</span><h2 id="zv-faq-title">Good to know before ordering.</h2><p>Everything you need to get started with your branded bottled water.</p><Link className="home-text-link" href="/contact">Ask us a question <Icon name="arrow" size={16}/></Link></div><div className="zv-faq-list"><details><summary>What is the minimum order?</summary><p>Our minimum order is 500 bottles. Share your quantity and delivery city so we can prepare a quotation.</p></details>
+<details><summary>Can I use my own business logo?</summary><p>Yes. Send your logo, preferred colours and business details. We discuss the label design with you before you approve the order.</p></details>
+<details><summary>Are the bottles filled and sealed?</summary><p>Yes. The agreed order includes 500 ml drinking-water bottles, filling, caps, seals and custom labels.</p></details>
+<details><summary>How much does a customized bottle order cost?</summary><p>Pricing depends on the quantity, label requirements and delivery arrangements. Request a quotation for your specific order.</p></details>
+<details><summary>Do you deliver outside Peshawar?</summary><p>We coordinate from Peshawar. Ask about delivery to your city, and we will confirm the available arrangements in your quotation.</p></details></div></div></section>
+
       <section className="home-cta-section">
         <div className="container">
           <div className="home-cta-panel" data-reveal>
@@ -215,6 +223,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-    </>
+    </div>
   );
 }
