@@ -13,6 +13,7 @@ import "./homepage.css";
 import "./water-theme.css";
 import "./bilingual.css";
 import "./responsive.css";
+import "./design-system.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });

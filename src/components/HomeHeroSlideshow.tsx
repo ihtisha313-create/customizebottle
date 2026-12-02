@@ -16,12 +16,12 @@ export default function HomeHeroSlideshow() {
             that feels like your brand.
           </p>
           <div className="home-hero-actions">
-            <a className="button button-primary home-hero-quote" href={whatsappUrl("Hello APNAAB, I would like a quotation for custom-branded 500 ml bottled water.")} target="_blank" rel="noreferrer">Get a quote</a>
+            <a className="button button-primary home-hero-quote" href={whatsappUrl("Hello ZarVera, I would like a quotation for custom-branded 500 ml bottled water.")} target="_blank" rel="noreferrer">Get a quote</a>
             <Link className="home-hero-explore" href="/bottles">View bottle details</Link>
           </div>
         </div>
-        <div className="home-hero-visual" aria-label="APNAAB 500 ml custom-labelled bottled water">
-          <WaterBottleVisual label="APNAAB" caption="" />
+        <div className="home-hero-visual" aria-label="ZarVera 500 ml custom-labelled bottled water">
+          <WaterBottleVisual label="ZarVera" caption="" />
         </div>
       </div>
     </section>

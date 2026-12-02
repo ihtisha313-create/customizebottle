@@ -110,7 +110,7 @@ export default function HomePage() {
             <Link className="home-text-link" href="/bottles">See the 500 ml bottle details <Icon name="arrow" size={16} /></Link>
           </div>
           <div className="home-product-water" data-reveal>
-            <WaterBottleVisual label="ZarVera" caption="THE ZarVera SIGNATURE" />
+            <WaterBottleVisual label="ZarVera" caption="THE ZARVERA SIGNATURE" />
             <div className="home-product-water-note"><span>01 / 03</span><strong>Water, shaped around your identity.</strong><small>Illustrative design direction</small></div>
           </div>
         </div>
