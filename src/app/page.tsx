@@ -110,7 +110,7 @@ export default function HomePage() {
             <Link className="home-text-link" href="/bottles">See the 500 ml bottle details <Icon name="arrow" size={16} /></Link>
           </div>
           <div className="home-product-water" data-reveal>
-            <WaterBottleVisual label="APNAAB" caption="THE APNAAB SIGNATURE" />
+            <WaterBottleVisual label="ZarVera" caption="THE ZarVera SIGNATURE" />
             <div className="home-product-water-note"><span>01 / 03</span><strong>Water, shaped around your identity.</strong><small>Illustrative design direction</small></div>
           </div>
         </div>
@@ -207,7 +207,7 @@ export default function HomePage() {
               </div>
             </div>
             <div className="home-cta-actions">
-              <a className="button button-primary home-cta-button" href={whatsappUrl("Hello APNAAB, I would like to discuss a custom-branded bottled-water order. Please guide me through the quotation process.")} target="_blank" rel="noreferrer">
+              <a className="button button-primary home-cta-button" href={whatsappUrl("Hello ZarVera, I would like to discuss a custom-branded bottled-water order. Please guide me through the quotation process.")} target="_blank" rel="noreferrer">
                 <Icon name="whatsapp" size={19} /> Talk to us on WhatsApp <Icon name="arrow" size={16} />
               </a>
               <Link className="home-cta-contact" href="/contact">Prefer to send your details another way? <span>Visit here <Icon name="arrow" size={14} /></span></Link>

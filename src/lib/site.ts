@@ -1,12 +1,12 @@
 export const siteConfig = {
-  name: "APNAAB",
+  name: "ZarVera",
   domain: "https://apnaab.com",
   plannedCustomDomain: "https://apnaab.com",
   whatsappNumber: "923468889433",
   whatsappDisplay: "+92 346 888 9433",
   minimumOrder: 500,
   location: "Peshawar, Pakistan",
-  tagline: "Your Brand. On Every Bottle.",
+  tagline: "Pure In Every Drop",
 };
 
 export function whatsappUrl(message?: string) {

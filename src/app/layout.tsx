@@ -20,36 +20,38 @@ const urdu = Noto_Nastaliq_Urdu({ subsets: ["arabic"], weight: ["400", "700"], v
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.domain),
-  title: { default: "APNAAB | Custom-Branded Bottled Water for Businesses", template: "%s | APNAAB" },
+  title: { default: "ZarVera | Custom-Branded Bottled Water for Businesses", template: "%s | ZarVera" },
   description: "Customized drinking-water bottles for hotels, restaurants, hospitals, wedding halls, events and businesses across Pakistan. Minimum order starts at 500 bottles.",
-  applicationName: "APNAAB",
+  applicationName: "ZarVera",
   icons: { icon: "/favicon.svg" },
   alternates: { canonical: siteConfig.domain },
   openGraph: {
     type: "website",
     locale: "en_PK",
     url: siteConfig.domain,
-    siteName: "APNAAB",
-    title: "Your Brand. On Every Bottle. | APNAAB",
+    siteName: "ZarVera",
+    title: "Your Brand. On Every Bottle. | ZarVera",
     description: "Custom-branded bottled-water solutions for businesses across Pakistan.",
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "APNAAB custom-branded bottled-water solutions" }]
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ZarVera custom-branded bottled-water solutions" }]
   },
   twitter: {
     card: "summary_large_image",
-    title: "APNAAB | Your Brand. On Every Bottle.",
+    title: "ZarVera | Your Brand. On Every Bottle.",
     description: "Custom-branded bottled-water solutions for businesses.",
     images: ["/opengraph-image"]
   },
   robots: { index: true, follow: true }
 };
 
-export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#07384B" };
+export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#0369A1" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const organization = {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: siteConfig.name,
+    logo: siteConfig.domain + "/apnaab-logo.svg",
+    slogan: siteConfig.tagline,
     url: siteConfig.domain,
     description: "Customized drinking-water bottles for businesses.",
     telephone: siteConfig.whatsappDisplay,

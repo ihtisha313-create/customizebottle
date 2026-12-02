@@ -9,7 +9,7 @@ type Props = {
 const bottlePath = "M145 145H235V177C235 194 245 205 262 217C283 232 293 255 293 281V600C293 635 269 660 235 665H145C111 660 87 635 87 600V281C87 255 97 232 118 217C135 205 145 194 145 177Z";
 
 export default function WaterBottleVisual({
-  label = "APNAAB",
+  label = "ZarVera",
   caption = "500 ML · CUSTOM-LABELLED WATER",
   compact = false,
 }: Props) {
@@ -23,7 +23,7 @@ export default function WaterBottleVisual({
   const labelClip = `${id}-label-clip`;
 
   return (
-    <div className={compact ? "water-product-stage apnaab-product-stage is-compact" : "water-product-stage apnaab-product-stage"} role="img" aria-label="APNAAB realistic clear 500 millilitre PET drinking-water bottle illustration">
+    <div className={compact ? "water-product-stage apnaab-product-stage is-compact" : "water-product-stage apnaab-product-stage"} role="img" aria-label="ZarVera realistic clear 500 millilitre PET drinking-water bottle illustration">
       <span className="apnaab-stage-halo" aria-hidden="true" />
       <svg className="apnaab-bottle-svg" viewBox="0 0 380 710" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
         <defs>

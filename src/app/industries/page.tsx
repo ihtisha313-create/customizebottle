@@ -41,7 +41,7 @@ export default function IndustriesPage() {
                   <Image className="industry-detail-photo" src={sector.image} alt={sector.imageAlt} fill sizes="(max-width: 820px) 100vw, 42vw" loading="lazy" />
                   <span className="industry-water-index">0{index + 1}</span>
                   <span className="industry-water-icon"><Icon name={sector.icon} size={43}/></span>
-                  <span className="industry-water-caption">APNAAB · CUSTOM-LABELLED WATER</span>
+                  <span className="industry-water-caption">ZarVera · CUSTOM-LABELLED WATER</span>
                 </div>
                 <div className="industry-detail-copy">
                   <span className="industry-detail-icon"><Icon name={sector.icon} size={20}/></span>
@@ -49,7 +49,7 @@ export default function IndustriesPage() {
                   <h3>{sector.title}</h3>
                   <p>{sector.body}</p>
                   <ul className="simple-list">{sector.examples.map((example) => <li key={example}><Icon name="check" size={16}/>{example}</li>)}</ul>
-                  <a className="text-link" href={whatsappUrl("Hello APNAAB, I represent a " + sector.title + " business and would like to discuss customized bottled water.")} target="_blank" rel="noreferrer">Discuss your order <Icon name="arrow" size={16}/></a>
+                  <a className="text-link" href={whatsappUrl("Hello ZarVera, I represent a " + sector.title + " business and would like to discuss customized bottled water.")} target="_blank" rel="noreferrer">Discuss your order <Icon name="arrow" size={16}/></a>
                 </div>
               </article>
             ))}
@@ -64,7 +64,7 @@ export default function IndustriesPage() {
             <p>Tell us where you plan to use the bottles and what quantity you need. We’ll help you plan the next step.</p>
             <span className="minimum-note">Minimum order: {siteConfig.minimumOrder} bottles</span>
           </div>
-          <a className="button button-primary button-large" href={whatsappUrl("Hello APNAAB, I would like to discuss a customized bottled-water solution for my business.")} target="_blank" rel="noreferrer"><Icon name="whatsapp" size={19}/> Talk to our team</a>
+          <a className="button button-primary button-large" href={whatsappUrl("Hello ZarVera, I would like to discuss a customized bottled-water solution for my business.")} target="_blank" rel="noreferrer"><Icon name="whatsapp" size={19}/> Talk to our team</a>
         </div>
       </section>
     </>

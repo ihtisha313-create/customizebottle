@@ -6,8 +6,8 @@ import WaterHero from "@/components/WaterHero";
 import { siteConfig, whatsappUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About APNAAB | Custom Bottle Branding in Pakistan",
-  description: "Meet APNAAB, a Peshawar-based service helping businesses plan custom-labelled 500 ml drinking-water bottles.",
+  title: "About ZarVera | Custom Bottle Branding in Pakistan",
+  description: "Meet ZarVera, a Peshawar-based service helping businesses plan custom-labelled 500 ml drinking-water bottles.",
   alternates: { canonical: "/about" },
 };
 
@@ -21,7 +21,7 @@ export default function AboutPage() {
   return (
     <>
       <WaterHero
-        eyebrow="ABOUT APNAAB"
+        eyebrow="ABOUT ZarVera"
         title={<>A little detail.<br /><em>A more personal welcome.</em></>}
         description="We help businesses make their bottled-water presentation feel like their own."
       />
@@ -30,16 +30,16 @@ export default function AboutPage() {
           <div className="about-copy">
             <span className="eyebrow">A LITTLE ABOUT US</span>
             <h2>A straightforward service,<br /><em>built around your brand.</em></h2>
-            <p>APNAAB is a Peshawar-based service for hotels, restaurants, clinics, wedding venues, event organisers and other businesses looking for custom-labelled drinking water.</p>
+            <p>ZarVera is a Peshawar-based service for hotels, restaurants, clinics, wedding venues, event organisers and other businesses looking for custom-labelled drinking water.</p>
             <p>You can share your logo, brand colours, label information, quantity and delivery city with us. We discuss the design and confirm the product, price and delivery details in a quotation before you decide to proceed.</p>
             <p>Our current offer is a custom-labelled 500 ml bottle. The minimum order is {siteConfig.minimumOrder} bottles.</p>
             <div className="about-actions">
               <Link className="button button-primary" href="/contact">Discuss your order <Icon name="arrow" size={17}/></Link>
-              <a className="text-link" href={whatsappUrl("Hello APNAAB, I would like to learn more about your customized bottled-water service.")} target="_blank" rel="noreferrer">Chat on WhatsApp <Icon name="whatsapp" size={17}/></a>
+              <a className="text-link" href={whatsappUrl("Hello ZarVera, I would like to learn more about your customized bottled-water service.")} target="_blank" rel="noreferrer">Chat on WhatsApp <Icon name="whatsapp" size={17}/></a>
             </div>
           </div>
           <div className="about-water-stage">
-            <WaterBottleVisual label="APNAAB" caption="A LITTLE DETAIL. YOUR WHOLE IDENTITY." />
+            <WaterBottleVisual label="ZarVera" caption="A LITTLE DETAIL. YOUR WHOLE IDENTITY." />
           </div>
         </div>
       </section>
@@ -83,7 +83,7 @@ export default function AboutPage() {
             <h2>Let's talk about <em>your bottle order.</em></h2>
             <p>Share your business type, quantity and delivery city. We'll help you plan the next step.</p>
           </div>
-          <a className="button button-primary button-large" href={whatsappUrl("Hello APNAAB, I would like to discuss a customized bottled-water order.")} target="_blank" rel="noreferrer"><Icon name="whatsapp" size={19}/> Contact the team</a>
+          <a className="button button-primary button-large" href={whatsappUrl("Hello ZarVera, I would like to discuss a customized bottled-water order.")} target="_blank" rel="noreferrer"><Icon name="whatsapp" size={19}/> Contact the team</a>
         </div>
       </section>
     </>

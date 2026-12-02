@@ -42,7 +42,7 @@ export default function PortfolioGrid() {
               <span className="portfolio-index">0{index + 1}</span>
               <span className="portfolio-concept">SETTING INSPIRATION</span>
               <span className="portfolio-water-icon"><Icon name={item.icon} size={30}/></span>
-              <span className="portfolio-waterline">APNAAB · YOUR LABEL</span>
+              <span className="portfolio-waterline">ZarVera · YOUR LABEL</span>
             </div>
             <div className="portfolio-card-copy"><span className="portfolio-label">{item.label}</span><h2>{item.title}</h2><p>{item.description}</p></div>
           </article>

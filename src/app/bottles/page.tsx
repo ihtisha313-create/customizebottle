@@ -6,8 +6,8 @@ import WaterHero from "@/components/WaterHero";
 import { siteConfig, whatsappUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Custom-Labelled 500 ml Water Bottles | APNAAB",
-  description: "Explore APNAAB's custom-labelled 500 ml drinking-water bottles, from label planning to complete filled, capped and sealed supply. Minimum order: 500 bottles.",
+  title: "Custom-Labelled 500 ml Water Bottles | ZarVera",
+  description: "Explore ZarVera's custom-labelled 500 ml drinking-water bottles, from label planning to complete filled, capped and sealed supply. Minimum order: 500 bottles.",
   alternates: { canonical: "/bottles" },
 };
 
@@ -30,7 +30,7 @@ export default function BottlesPage() {
       <section className="section">
         <div className="container product-layout">
           <div className="product-image-wrap water-product-card">
-            <WaterBottleVisual label="APNAAB" caption="CUSTOM-LABELLED · 500 ML" />
+            <WaterBottleVisual label="ZarVera" caption="CUSTOM-LABELLED · 500 ML" />
             <span className="product-image-tag">ILLUSTRATIVE PRODUCT VISUAL</span>
           </div>
           <div className="product-copy">
@@ -39,7 +39,7 @@ export default function BottlesPage() {
             <p>For a hotel, restaurant, clinic or event, a custom-labelled bottle is a simple way to make your presentation feel more personal and consistent.</p>
             <div className="product-spec"><span>BOTTLE SIZE</span><strong>500 ml</strong><small>Ask us about other sizes or formats.</small></div>
             <div className="minimum-panel"><div><span>MINIMUM ORDER</span><strong>{siteConfig.minimumOrder} bottles</strong></div><Icon name="check" size={22}/></div>
-            <a className="button button-primary" href={whatsappUrl("Hello APNAAB, please share a quotation for the 500 ml customized bottled-water option. I understand the minimum order is 500 bottles.")} target="_blank" rel="noreferrer"><Icon name="whatsapp" size={18}/> Get a quote for your bottles</a>
+            <a className="button button-primary" href={whatsappUrl("Hello ZarVera, please share a quotation for the 500 ml customized bottled-water option. I understand the minimum order is 500 bottles.")} target="_blank" rel="noreferrer"><Icon name="whatsapp" size={18}/> Get a quote for your bottles</a>
           </div>
         </div>
       </section>
