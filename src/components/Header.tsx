@@ -1,5 +1,5 @@
 "use client";
-import Image from "next/image";
+import ZarVeraMark from "@/components/ZarVeraMark";
 import Link from "next/link";
 import { useState } from "react";
 import { Icon } from "@/components/Icons";
@@ -22,7 +22,7 @@ export default function Header() {
     <header className="site-header">
       <div className="container header-inner">
         <Link className="brand" href="/" aria-label="ZarVera home" onClick={() => setOpen(false)}>
-          <span className="brand-mark"><Image src="/apnaab-symbol.svg" alt="" width={88} height={108} priority sizes="48px" /></span>
+          <span className="brand-mark"><ZarVeraMark id="zv-header" /></span>
           <span className="brand-copy">
             <strong>ZarVera</strong>
             <small>PURE IN EVERY DROP</small>

@@ -1,4 +1,4 @@
-import Image from "next/image";
+import ZarVeraMark from "@/components/ZarVeraMark";
 import Link from "next/link";
 import { Icon } from "@/components/Icons";
 import { siteConfig, whatsappUrl } from "@/lib/site";
@@ -6,7 +6,7 @@ export default function Footer() {
   return <footer className="site-footer">
     <div className="container footer-main">
       <div className="footer-brand-block">
-        <Link className="brand brand-light footer-brand" href="/" aria-label="ZarVera — Pure In Every Drop"><Image className="footer-full-logo" src="/apnaab-logo.svg" alt="ZarVera logo — Pure In Every Drop" width={108} height={151} sizes="(max-width: 560px) 160px, 205px" /></Link>
+        <Link className="brand brand-light footer-brand" href="/" aria-label="ZarVera — Pure In Every Drop"><span className="footer-vector-brand"><ZarVeraMark id="zv-footer" size={58} /><span className="footer-vector-copy"><strong>ZarVera</strong><small>PURE IN EVERY DROP</small></span></span></Link>
         <p>Custom-labelled 500 ml drinking water for businesses and events. A bottle order planned around your brand and requirements.</p>
         <span className="footer-location"><Icon name="pin" size={16}/> {siteConfig.location}</span>
       </div>
