@@ -163,7 +163,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="zv-portfolio-teaser" aria-labelledby="zv-portfolio-title"><div className="container zv-portfolio-panel"><div><span className="home-section-kicker">YOUR LABEL, YOUR IDENTITY</span><h2 id="zv-portfolio-title">See what your brand could look like.</h2><p>Explore presentation ideas for hospitality, events and businesses. These are illustrative examples, not completed customer orders.</p><Link className="button button-primary" href="/portfolio">Explore the portfolio <Icon name="arrow" size={16}/></Link></div><div className="zv-portfolio-preview"><WaterBottleVisual label="YOUR BRAND" caption="" compact /></div></div></section>
+      <section className="zv-portfolio-teaser" aria-labelledby="zv-portfolio-title"><div className="container zv-portfolio-panel"><div><span className="home-section-kicker">YOUR LABEL, YOUR IDENTITY</span><h2 id="zv-portfolio-title">See what your brand could look like.</h2><p>Explore presentation ideas for hospitality, events and businesses. These are illustrative examples, not completed customer orders.</p><Link className="button button-primary" href="/portfolio">Explore the portfolio <Icon name="arrow" size={16}/></Link> <Link className="text-link" href="/bottles#customize">Try the label studio <Icon name="arrow" size={16}/></Link></div><div className="zv-portfolio-preview"><WaterBottleVisual label="YOUR BRAND" caption="" compact /></div></div></section>
 
       <section className="home-intent-section" aria-labelledby="home-intent-title">
         <div className="container">

@@ -19,7 +19,7 @@ const values = [
 
 export default function AboutPage() {
   return (
-    <>
+    <div className="zv-inner">
       <WaterHero
         eyebrow="ABOUT ZarVera"
         title={<>A little detail.<br /><em>A more personal welcome.</em></>}
@@ -86,6 +86,6 @@ export default function AboutPage() {
           <a className="button button-primary button-large" href={whatsappUrl("Hello ZarVera, I would like to discuss a customized bottled-water order.")} target="_blank" rel="noreferrer"><Icon name="whatsapp" size={19}/> Contact the team</a>
         </div>
       </section>
-    </>
+    </div>
   );
 }

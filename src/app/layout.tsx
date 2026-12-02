@@ -15,6 +15,7 @@ import "./bilingual.css";
 import "./responsive.css";
 import "./design-system.css";
 import "./home-editorial.css";
+import "./inner-editorial.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });

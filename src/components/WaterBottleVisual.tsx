@@ -4,6 +4,9 @@ type Props = {
   label?: string;
   caption?: string;
   compact?: boolean;
+  labelColour?: string;
+  logoSrc?: string;
+  custom?: boolean;
 };
 
 const bottlePath = "M145 145H235V177C235 194 245 205 262 217C283 232 293 255 293 281V600C293 635 269 660 235 665H145C111 660 87 635 87 600V281C87 255 97 232 118 217C135 205 145 194 145 177Z";
@@ -12,6 +15,9 @@ export default function WaterBottleVisual({
   label = "ZarVera",
   caption = "500 ML · CUSTOM-LABELLED WATER",
   compact = false,
+  labelColour,
+  logoSrc,
+  custom = false,
 }: Props) {
   const id = useId().replace(/:/g, "");
   const pet = `${id}-pet`;
@@ -21,6 +27,9 @@ export default function WaterBottleVisual({
   const clip = `${id}-clip`;
   const gloss = `${id}-gloss`;
   const labelClip = `${id}-label-clip`;
+  const lightLabel = labelColour === "#FFFFFF" || labelColour === "#D8B87D";
+  const ink = custom && labelColour ? (lightLabel ? "#082442" : "#FFFFFF") : "#073a50";
+  const secondaryInk = custom && labelColour ? ink : "#087e8b";
 
   return (
     <div className={compact ? "water-product-stage apnaab-product-stage is-compact" : "water-product-stage apnaab-product-stage"} role="img" aria-label="ZarVera realistic clear 500 millilitre PET drinking-water bottle illustration">
@@ -101,14 +110,14 @@ export default function WaterBottleVisual({
         <path d="M159 107H221V143H159Z" fill={`url(#${pet})`} stroke="#eaffff" strokeOpacity=".7" strokeWidth="2"/>
         <path d="M165 112V138M215 112V138" stroke="#ffffff" strokeOpacity=".5" strokeWidth="2"/>
 
-        <rect x="98" y="319" width="184" height="139" rx="10" fill={`url(#${labelFill})`} stroke="#ffffff" strokeWidth="4"/>
+        <rect x="98" y="319" width="184" height="139" rx="10" fill={custom && labelColour ? labelColour : `url(#${labelFill})`} stroke="#ffffff" strokeWidth="4"/>
         <rect x="105" y="326" width="170" height="125" rx="7" fill="none" stroke="#0b7d91" strokeOpacity=".22" strokeWidth="1.5"/>
         <path d="M113 344H267" stroke="#12a5ab" strokeOpacity=".26" strokeWidth="2"/>
-        <image href="/apnaab-symbol.svg" x="170" y="344" width="40" height="31" preserveAspectRatio="xMidYMid meet"/>
-        <text x="190" y="405" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="29" fontWeight="800" letterSpacing="1.2" fill="#073a50">{label}</text>
-        <text x="190" y="426" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="9" fontWeight="800" letterSpacing="2.2" fill="#087e8b">CUSTOM DRINKING WATER</text>
+        {custom ? (logoSrc ? <image href={logoSrc} x="125" y="345" width="130" height="38" preserveAspectRatio="xMidYMid meet"/> : <path d="M190 345C181 357 177 363 177 370A13 13 0 0 0 203 370C203 363 199 357 190 345Z" fill={ink} opacity=".9"/>) : <image href="/apnaab-symbol.svg" x="170" y="344" width="40" height="31" preserveAspectRatio="xMidYMid meet"/>}
+        <text x="190" y="405" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize={custom ? Math.min(27, 240 / Math.max(label.length, 1)) : 29} fontWeight="800" letterSpacing={custom ? "0" : "1.2"} fill={ink}>{label}</text>
+        <text x="190" y="426" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="9" fontWeight="800" letterSpacing="2.2" fill={secondaryInk}>CUSTOM DRINKING WATER</text>
         <path d="M135 438H245" stroke="#0e9fa7" strokeOpacity=".45" strokeWidth="1.5"/>
-        <text x="190" y="448" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="7" fontWeight="700" letterSpacing="1.4" fill="#527987">YOUR IDENTITY · YOUR LABEL</text>
+        <text x="190" y="448" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="7" fontWeight="700" letterSpacing="1.4" fill={custom ? ink : "#527987"}>YOUR IDENTITY · YOUR LABEL</text>
         <text x="260" y="623" textAnchor="end" fontFamily="Arial, sans-serif" fontSize="12" fontWeight="800" fill="#efffff" stroke="#0b5975" strokeOpacity=".34" strokeWidth=".6">500 ml</text>
         <g className="apnaab-label-shimmer" clipPath={`url(#${labelClip})`}>
           <path d="M91 310L116 310L205 465L180 465Z" fill={`url(#${gloss})`}/>

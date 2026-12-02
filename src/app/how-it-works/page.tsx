@@ -30,7 +30,7 @@ const faqs = [
 
 export default function HowItWorksPage() {
   return (
-    <>
+    <div className="zv-inner">
       <WaterHero
         eyebrow="HOW IT WORKS"
         title={<>From first message<br /><em>to your bottle order.</em></>}
@@ -74,6 +74,6 @@ export default function HowItWorksPage() {
           <Link href="/contact" className="button button-primary button-large">Request a quote <Icon name="arrow" size={18}/></Link>
         </div>
       </section>
-    </>
+    </div>
   );
 }

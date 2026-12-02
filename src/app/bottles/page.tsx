@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Icon } from "@/components/Icons";
+import BottleCustomizer from "@/components/BottleCustomizer";
 import WaterBottleVisual from "@/components/WaterBottleVisual";
 import WaterHero from "@/components/WaterHero";
 import { siteConfig, whatsappUrl } from "@/lib/site";
@@ -20,7 +21,7 @@ const details = [
 
 export default function BottlesPage() {
   return (
-    <>
+    <div className="zv-inner">
       <WaterHero
         eyebrow="OUR BOTTLES"
         title={<>One bottle.<br /><em>Made unmistakably yours.</em></>}
@@ -40,9 +41,11 @@ export default function BottlesPage() {
             <div className="product-spec"><span>BOTTLE SIZE</span><strong>500 ml</strong><small>Ask us about other sizes or formats.</small></div>
             <div className="minimum-panel"><div><span>MINIMUM ORDER</span><strong>{siteConfig.minimumOrder} bottles</strong></div><Icon name="check" size={22}/></div>
             <a className="button button-primary" href={whatsappUrl("Hello ZarVera, please share a quotation for the 500 ml customized bottled-water option. I understand the minimum order is 500 bottles.")} target="_blank" rel="noreferrer"><Icon name="whatsapp" size={18}/> Get a quote for your bottles</a>
+            <Link className="text-link" href="#customize">Customize your bottle <Icon name="arrow" size={16}/></Link>
           </div>
         </div>
       </section>
+      <BottleCustomizer />
       <section className="section soft-section">
         <div className="container">
           <div className="section-heading centered">
@@ -87,6 +90,6 @@ export default function BottlesPage() {
           <Link className="button button-primary button-large" href="/contact">Request a quote <Icon name="arrow" size={18}/></Link>
         </div>
       </section>
-    </>
+    </div>
   );
 }

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function PortfolioPage() {
   return (
-    <>
+    <div className="zv-inner">
       <WaterHero
         eyebrow="OUR PORTFOLIO"
         title={<>Ideas that put<br /><em>your brand in view.</em></>}
@@ -34,6 +34,6 @@ export default function PortfolioPage() {
           <a className="button button-primary button-large" href={whatsappUrl("Hello ZarVera, I have a bottle label design idea and would like to discuss a customized order.")} target="_blank" rel="noreferrer"><Icon name="whatsapp" size={19}/> Discuss your design</a>
         </div>
       </section>
-    </>
+    </div>
   );
 }

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <section className="section legal-section">
+    <div className="zv-inner"><section className="section legal-section">
       <div className="container legal-container">
         <span className="eyebrow">ZarVera</span>
         <h1>Terms &amp; <em>Conditions</em></h1>
@@ -38,6 +38,6 @@ export default function TermsPage() {
         </article>
         <div className="legal-back"><Link href="/">Back to home</Link><Link href="/privacy-policy">Read Privacy Policy</Link></div>
       </div>
-    </section>
+    </section></div>
   );
 }

@@ -21,7 +21,7 @@ const sectors = [
 
 export default function IndustriesPage() {
   return (
-    <>
+    <div className="zv-inner">
       <WaterHero
         eyebrow="INDUSTRIES WE SERVE"
         title={<>Made for your<br /><em>kind of business.</em></>}
@@ -67,6 +67,6 @@ export default function IndustriesPage() {
           <a className="button button-primary button-large" href={whatsappUrl("Hello ZarVera, I would like to discuss a customized bottled-water solution for my business.")} target="_blank" rel="noreferrer"><Icon name="whatsapp" size={19}/> Talk to our team</a>
         </div>
       </section>
-    </>
+    </div>
   );
 }

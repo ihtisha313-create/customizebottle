@@ -4,7 +4,7 @@ import { siteConfig, whatsappUrl } from "@/lib/site";
 export const metadata: Metadata = { title: "Privacy Policy", description: "Learn how the ZarVera website handles information shared through quotation inquiries and WhatsApp contact links.", alternates: { canonical: "/privacy-policy" } };
 export default function PrivacyPolicyPage() {
   return (
-    <section className="section legal-section">
+    <div className="zv-inner"><section className="section legal-section">
       <div className="container legal-container">
         <span className="eyebrow">ZarVera</span>
         <h1>Privacy <em>Policy</em></h1>
@@ -17,10 +17,11 @@ export default function PrivacyPolicyPage() {
           <p>When you select a WhatsApp contact or submit the quotation form, your browser opens WhatsApp with a prepared message. The message is not sent until you choose to send it in WhatsApp. Information you send through WhatsApp is handled by WhatsApp under its own terms and privacy policy.</p>
           <h2>3. Website storage</h2>
           <p>This website does not provide customer accounts, online payments or a database-backed inquiry submission service. The quotation form formats the inquiry in your browser and opens WhatsApp; it does not submit the form contents to a ZarVera website database. When you choose Urdu, the site saves that language preference in your browser's local storage so it can remember your choice on a later visit. That preference is not sent to ZarVera.</p>
+          <p>The label preview uses your selected logo image only in your browser. It is not uploaded to ZarVera. If you choose to share it, attach the image separately in WhatsApp.</p>
           <h2>4. Technical information</h2>
           <p>The website is hosted by a third-party hosting provider. The provider may process technical information such as IP address, browser details and request logs as needed to deliver, secure and maintain the website. We have not added advertising trackers or an analytics profile to the current website.</p>
           <h2>5. Visual design and external services</h2>
-          <p>The water-motion backgrounds and decorative surfaces on this website are rendered locally by CSS and SVG. They do not load stock-photo galleries or looping background-video files. WhatsApp links open an external service, which may process information according to its own policies.</p>
+          <p>Some pages display external stock photographs and a desktop background video. Requests to those providers or the image optimization service may involve technical information needed to deliver the media. WhatsApp links open an external service, which may process information according to its own policies.</p>
           <h2>6. Sharing and sensitive information</h2>
           <p>Do not include passwords, payment card information, identity documents or other sensitive personal information in a quotation inquiry. We do not sell inquiry details. We may use the details you choose to share to respond to your business inquiry and discuss the requested order.</p>
           <h2>7. Updates</h2>
@@ -30,6 +31,6 @@ export default function PrivacyPolicyPage() {
         </article>
         <div className="legal-back"><Link href="/">Back to home</Link><Link href="/terms">Read Terms &amp; Conditions</Link></div>
       </div>
-    </section>
+    </section></div>
   );
 }

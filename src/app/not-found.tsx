@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function NotFound() {
   return (
-    <section className="not-found-section">
+    <div className="zv-inner"><section className="not-found-section">
       <div className="container not-found-content">
         <span className="not-found-code">404</span>
         <span className="eyebrow">PAGE NOT FOUND</span>
@@ -22,6 +22,6 @@ export default function NotFound() {
           <a className="button button-secondary" href={whatsappUrl("Hello ZarVera, I found a broken link on your website and need help.")} target="_blank" rel="noreferrer"><Icon name="whatsapp" size={18}/> Contact us</a>
         </div>
       </div>
-    </section>
+    </section></div>
   );
 }
